@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    background: #f8fffd;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply rounded-full px-4 py-2 text-sm font-semibold text-slate-600 transition hover:bg-cyan-50 hover:text-ocean;
+  }
+
+  .nav-link-active {
+    @apply bg-cyan-100 text-ocean;
+  }
+
+  .icon-button {
+    @apply grid h-10 w-10 place-items-center rounded-full border border-cyan-100 bg-white/80 text-ocean shadow-sm transition hover:-translate-y-0.5 hover:shadow-md;
+  }
+
+  .glass-panel {
+    @apply rounded-[2rem] border border-white/55 bg-white/70 shadow-glow backdrop-blur-2xl;
+  }
+
+  .section {
+    @apply mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-sm font-bold uppercase tracking-[0.22em] text-lagoon;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border border-cyan-100 bg-white px-4 py-3 text-sm outline-none transition focus:border-lagoon focus:ring-4 focus:ring-cyan-100;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-lagoon to-emerald px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:-translate-y-0.5;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cyan-200 bg-white px-5 py-3 text-sm font-bold text-ocean shadow-sm transition hover:-translate-y-0.5;
+  }
+}

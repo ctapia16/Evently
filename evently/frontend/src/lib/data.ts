@@ -1,0 +1,88 @@
+import type { Category, EventPlan, Provider } from "../types/domain";
+
+export const categories: Category[] = [
+  { id: "venues", name: "Venues", description: "Beach clubs, villas, gardens, and ballrooms.", icon: "MapPin" },
+  { id: "catering", name: "Catering", description: "Chef-led menus, bars, tastings, and staff.", icon: "Utensils" },
+  { id: "decoration", name: "Decoration", description: "Floral, lighting, tablescapes, and styling.", icon: "Sparkles" },
+  { id: "djs", name: "DJs", description: "DJs, sound systems, and dance-floor energy.", icon: "Music" },
+  { id: "live-music", name: "Live Music", description: "Bands, acoustic trios, and ceremony musicians.", icon: "Mic2" },
+  { id: "photographers", name: "Photographers", description: "Editorial, documentary, and destination coverage.", icon: "Camera" },
+  { id: "videographers", name: "Videographers", description: "Cinematic films, reels, and full event edits.", icon: "Video" },
+  { id: "jump-houses", name: "Jump Houses", description: "Luxury inflatables and kids entertainment.", icon: "PartyPopper" },
+  { id: "dress-rentals", name: "Dress Rentals", description: "Formalwear and resort-ready styling.", icon: "Shirt" },
+  { id: "invitations", name: "Invitations", description: "Digital and print stationery suites.", icon: "Mail" },
+  { id: "event-planning", name: "Event Planning", description: "Full-service coordinators and day-of teams.", icon: "CalendarCheck" },
+  { id: "event-staff", name: "Event Staff", description: "Hosts, waitstaff, security, and production teams.", icon: "Users" },
+  { id: "bartenders", name: "Bartenders", description: "Signature cocktails, mezcal bars, and service staff.", icon: "Wine" },
+  { id: "sound-lighting", name: "Sound & Lighting", description: "Stages, ambient lighting, and AV production.", icon: "Lightbulb" },
+];
+
+export const providers: Provider[] = [
+  {
+    id: "maya-vista",
+    businessName: "Maya Vista Villas",
+    category: "Venues",
+    location: "Tulum, Quintana Roo",
+    rating: 4.9,
+    reviewCount: 186,
+    verified: true,
+    startingPrice: 4200,
+    imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+    specialties: ["Beach ceremonies", "Private villas", "Sunset receptions"],
+  },
+  {
+    id: "azure-feast",
+    businessName: "Azure Feast Catering",
+    category: "Catering",
+    location: "Playa del Carmen",
+    rating: 4.8,
+    reviewCount: 129,
+    verified: true,
+    startingPrice: 78,
+    imageUrl: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80",
+    specialties: ["Coastal Mexican", "Open bar", "Vegan menus"],
+  },
+  {
+    id: "selva-bloom",
+    businessName: "Selva Bloom Studio",
+    category: "Decoration",
+    location: "Riviera Maya",
+    rating: 4.9,
+    reviewCount: 91,
+    verified: true,
+    startingPrice: 1600,
+    imageUrl: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80",
+    specialties: ["Tropical florals", "Tablescapes", "Canopy installs"],
+  },
+  {
+    id: "onda-lux",
+    businessName: "Onda Lux DJs",
+    category: "DJs",
+    location: "Cancun",
+    rating: 4.7,
+    reviewCount: 74,
+    verified: false,
+    startingPrice: 950,
+    imageUrl: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80",
+    specialties: ["Afro house", "Latin sets", "Lighting packages"],
+  },
+];
+
+export const fallbackPlan: EventPlan = {
+  summary: "A premium coastal celebration with a relaxed arrival, elegant dinner service, and a high-energy evening experience.",
+  budgetAllocation: [
+    { item: "Venue", amount: 4200, note: "Private outdoor setting with backup weather plan." },
+    { item: "Catering and bar", amount: 5200, note: "Three-course dinner, cocktail hour, and signature drinks." },
+    { item: "Decor and florals", amount: 2600, note: "Tropical floral focal points and glass candle styling." },
+    { item: "Music and production", amount: 1800, note: "DJ, ceremony audio, and warm ambient lighting." },
+  ],
+  checklist: ["Confirm venue availability", "Book catering tasting", "Approve moodboard", "Finalize timeline", "Send guest logistics"],
+  timeline: [
+    { time: "4:00 PM", task: "Guest arrival and welcome cocktails" },
+    { time: "5:00 PM", task: "Ceremony or opening moment" },
+    { time: "6:00 PM", task: "Golden-hour portraits and cocktail hour" },
+    { time: "7:30 PM", task: "Dinner service" },
+    { time: "9:00 PM", task: "Music, dancing, and late-night bites" },
+  ],
+  recommendedProviders: ["Maya Vista Villas", "Azure Feast Catering", "Selva Bloom Studio", "Onda Lux DJs"],
+};

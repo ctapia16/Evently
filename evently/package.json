@@ -1,0 +1,17 @@
+{
+  "name": "evently",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered event planning marketplace monorepo.",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "install": "pnpm install --ignore-scripts",
+    "dev": "pnpm --parallel --filter frontend --filter backend dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,css,sql,yml,yaml}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}

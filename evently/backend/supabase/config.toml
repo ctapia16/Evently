@@ -1,0 +1,47 @@
+project_id = "evently"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "storage"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173/dashboard"]
+jwt_expiry = 3600
+enable_signup = true
+
+[storage]
+enabled = true
+
+[functions.generate-event-plan]
+verify_jwt = true
+
+[functions.recommend-providers]
+verify_jwt = true
+
+[functions.booking-created]
+verify_jwt = true
+
+[functions.booking-accepted]
+verify_jwt = true
+
+[functions.booking-rejected]
+verify_jwt = true
+
+[functions.booking-completed]
+verify_jwt = true
+
+[functions.provider-verification]
+verify_jwt = true
